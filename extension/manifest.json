@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Select to CSV",
+  "version": "0.1.0",
+  "description": "Turn selected webpage text into a reviewable CSV table.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "action": {
+    "default_title": "Convert selection to CSV",
+    "default_popup": "popup.html"
+  }
+}

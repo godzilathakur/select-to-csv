@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Select to CSV</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">SELECT TO CSV</div>
+      <h1>Review your table</h1>
+      <p id="status" role="status">Reading the selected text…</p>
+    </header>
+    <section aria-label="Table preview">
+      <div class="preview-heading"><h2>Editable preview</h2><span id="shape"></span></div>
+      <div id="table-wrap" class="table-wrap" aria-live="polite"></div>
+      <label for="source">Edit rows and columns (tabs separate columns)</label>
+      <textarea id="source" spellcheck="false" aria-label="Editable tab-separated table data"></textarea>
+    </section>
+    <footer>
+      <button id="copy" class="primary" disabled>Copy CSV</button>
+      <button id="download" disabled>Download .csv</button>
+    </footer>
+    <div id="toast" aria-live="polite"></div>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
