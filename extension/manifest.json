@@ -3,9 +3,19 @@
   "name": "Select to CSV",
   "version": "0.1.0",
   "description": "Turn selected webpage text into a reviewable CSV table.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
   "permissions": ["activeTab", "scripting", "clipboardWrite"],
   "action": {
     "default_title": "Convert selection to CSV",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    },
     "default_popup": "popup.html"
   }
 }
